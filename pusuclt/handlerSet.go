@@ -2,6 +2,7 @@ package pusuclt
 
 import (
 	"errors"
+	"slices"
 )
 
 var (
@@ -52,8 +53,8 @@ func (hs handlerSet) handlerCount() int {
 func (hs *handlerSet) removeTrailingNils() {
 	count := 0
 
-	for i := len(hs.handlersInOrder) - 1; i >= 0; i-- {
-		if hs.handlersInOrder[i] != nil {
+	for _, v := range slices.Backward(hs.handlersInOrder) {
+		if v != nil {
 			break
 		}
 
