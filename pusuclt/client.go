@@ -640,7 +640,7 @@ Loop:
 		if err = c.handleMessageByType(msg); err != nil {
 			c.logger.Error("message handling error",
 				msg.MT.Attr(),
-				pusu.ErrorAttr((err)))
+				pusu.ErrorAttr(err))
 
 			break Loop
 		}
