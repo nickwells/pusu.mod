@@ -305,9 +305,9 @@ func makeTestMsgHandler(buf *bytes.Buffer, handlerNum int) MsgHandler {
 
 func TestConnAddHandler(t *testing.T) {
 	msgHandlerBuf1 := &bytes.Buffer{}
-	mh1 := makeTestMsgHandler(msgHandlerBuf1, 0)
+	mh1 := makeTestMsgHandler(msgHandlerBuf1, 1)
 	msgHandlerBuf2 := &bytes.Buffer{}
-	mh2 := makeTestMsgHandler(msgHandlerBuf2, 0)
+	mh2 := makeTestMsgHandler(msgHandlerBuf2, 2)
 
 	// THWithErr bundles TopicHandlers with the expected return from the
 	// addHandler method
