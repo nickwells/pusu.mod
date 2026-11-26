@@ -24,8 +24,9 @@ const _MsgType_name = "InvalidStartPublishSubscribeUnsubscribePingErrorAckMaxMsg
 var _MsgType_index = [...]uint8{0, 7, 12, 19, 28, 39, 43, 48, 51, 61}
 
 func (i MsgType) String() string {
-	if i >= MsgType(len(_MsgType_index)-1) {
+	idx := int(i) - 0
+	if i < 0 || idx >= len(_MsgType_index)-1 {
 		return "MsgType(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
-	return _MsgType_name[_MsgType_index[i]:_MsgType_index[i+1]]
+	return _MsgType_name[_MsgType_index[idx]:_MsgType_index[idx+1]]
 }
