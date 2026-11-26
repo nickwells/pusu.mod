@@ -3,7 +3,7 @@ package pusu
 import (
 	"testing"
 
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 func TestCertPool(t *testing.T) {
@@ -53,9 +53,9 @@ func TestCertPool(t *testing.T) {
 				testhelper.CheckExpErr(t, err, tc)
 			}
 
-			panicked, panicVal := testhelper.PanicSafe(func() { ci.CertPool() })
+			pi := testhelper.PanicSafe(func() { ci.CertPool() })
 
-			testhelper.CheckExpPanic(t, panicked, panicVal, tc)
+			testhelper.CheckExpPanic(t, pi, tc)
 		})
 	}
 }
@@ -140,9 +140,9 @@ func TestCert(t *testing.T) {
 				testhelper.CheckExpErr(t, err, tc)
 			}
 
-			panicked, panicVal := testhelper.PanicSafe(func() { ci.Cert() })
+			pi := testhelper.PanicSafe(func() { ci.Cert() })
 
-			testhelper.CheckExpPanic(t, panicked, panicVal, tc)
+			testhelper.CheckExpPanic(t, pi, tc)
 		})
 	}
 }

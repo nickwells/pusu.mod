@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/pusu.mod/pusu"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 func TestAllHandlers(t *testing.T) {

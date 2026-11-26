@@ -4,7 +4,7 @@ import (
 	"log/slog"
 	"testing"
 
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 func TestTopic(t *testing.T) {
@@ -46,7 +46,7 @@ func TestTopic(t *testing.T) {
 			testhelper.CheckExpErr(t, err, tc)
 
 			slc := tc.topic.SubTopics()
-			testhelper.DiffStringSlice(t,
+			testhelper.DiffSliceString(t,
 				tc.IDStr(), "sub-topics",
 				slc, tc.expectedSlice)
 		})

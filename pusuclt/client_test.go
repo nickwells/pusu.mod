@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/nickwells/pusu.mod/pusu"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 	"google.golang.org/protobuf/proto"
 )
 
